@@ -1,0 +1,113 @@
+        body {
+            font-family: "Times New Roman", Times, serif;
+            background-color: #fff;
+            color: #000;
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        /* A fő keret (fieldset) stílusa */
+        fieldset {
+            border: 1px solid #000;
+            padding: 15px 20px 20px 20px;
+            margin: 0;
+        }
+
+        legend {
+            font-size: 18px;
+            padding: 0 5px;
+            margin-left: -5px;
+            /* Hogy a vonalra simuljon a szöveg */
+        }
+
+        /* Címkék stílusa */
+        label {
+            display: block;
+            font-size: 16px;
+            margin-top: 12px;
+            margin-bottom: 4px;
+        }
+
+        /* Bemeneti mezők (inputok) */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"] {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 6px 8px;
+            border: 1px solid #a0a0a0;
+            border-radius: 4px;
+            background-color: #eef4fc;
+            /* Enyhe kékesszürke háttér */
+            font-family: Arial, sans-serif;
+            /* Az input mezőknél a kép sima betűtípust mutat */
+            font-size: 14px;
+        }
+
+        /* A dátum mező kicsit más stílust igényel */
+        input[type="date"] {
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        /* Rádiógombok csoportja */
+        .radio-group {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        .radio-group label {
+            display: flex;
+            align-items: center;
+            margin: 0;
+            font-size: 16px;
+            cursor: default;
+        }
+
+        input[type="radio"] {
+            margin: 0 5px 0 0;
+        }
+
+        /* Szövegterület (Textarea) */
+        textarea {
+            width: 100%;
+            height: 50px;
+            box-sizing: border-box;
+            padding: 6px 8px;
+            border: 1px solid #a0a0a0;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 14px;
+            resize: vertical;
+            background-color: #fff;
+            /* A textarea háttere fehér a képen */
+        }
+
+        /* Gomb stílusa */
+        .submit-btn {
+            margin-top: 20px;
+            padding: 4px 15px;
+            font-family: inherit;
+            font-size: 16px;
+            background-color: #e0e0e0;
+            border: 1px solid #000;
+            border-radius: 3px;
+            box-shadow: 1px 1px 0px #888;
+            /* Enyhe 3D hatás */
+            cursor: pointer;
+        }
+
+        .submit-btn:active {
+            box-shadow: inset 1px 1px 0px #888;
+            transform: translateY(1px);
+        }
